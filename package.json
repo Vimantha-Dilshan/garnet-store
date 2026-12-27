@@ -1,0 +1,9 @@
+{
+  "name": "garnet-tech-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Garnet Tech Store: static brand showcase for GitHub Pages.",
+  "type": "module",
+  "scripts": { "build": "node purge.mjs && node build.mjs", "dev": "python3 -m http.server 8080" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
