@@ -82,7 +82,7 @@ Three.js stays outside the bundle (`vendor/three/`) and loads only when a 3D sec
 
 1. Push this folder to a repository.
 2. **Settings, Pages**, choose the branch and the folder that contains `index.html`.
-3. Replace `https://YOUR-USER.github.io/garnet-tech-store/` in `sitemap.xml`, `robots.txt` and the JSON-LD in `index.html` with your real address.
+3. Replace `https://vimantha-dilshan.github.io/garnet-store/` in `sitemap.xml`, `robots.txt` and the JSON-LD in `index.html` with your real address.
 4. If you change images, fonts or vendor files, bump `V` in `sw.js` so returning visitors get the new files.
 
 ## Store details
